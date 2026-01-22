@@ -1,0 +1,475 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+/* first section */
+.firstsection{
+        background-image: url("assets/slide-01.jpg");
+        background-repeat: no-repeat;
+        background-position: top;
+        background-size: cover;
+        padding: 10px;
+    }
+    header{
+        display: flex;
+        justify-content: space-around;
+        align-items: inherit;
+    }
+    .icon img{
+        width: 280px;
+        padding: 5px 10px;
+        margin: 5px 5px;
+    }
+    .menu i{
+        font-size: 30px;
+        margin-top: 30px;
+        display: none;
+    }
+    .menubar ul{
+        margin-top: 15px;
+    }
+    .menubar ul li{
+        list-style-type: none;
+        padding: 10px;
+        display: inline-block;
+        margin-top: 15px;
+    }
+    .menubar ul li a{
+        color: #fff;
+        text-decoration: none;
+        font-size: 16px;
+    }
+    .menubar ul li a:hover{
+        color: #ff4f1ac4;
+        transition: all 0.5s ease-in-out;
+    }
+    .menubar .supermenu{
+        position: relative;
+    }
+    .menubar .submenu{
+        position: absolute;
+        top: 65%;
+        left: -30%;
+        display: none;
+        /* text-align: center; */
+        border-bottom: 1px solid grey;
+    }
+    .submenu li{
+        width: 150px;
+    }
+    .submenu li a{
+       color: #000 !important;
+    }
+    .submenu li a:hover{
+       color:  #ff4f1ac4 !important;
+       margin-left: 20px;
+    }
+    .menubar .supermenu:hover .submenu{
+        display: block;
+        background-color: #fff;
+        border-radius: 10px;  
+    }
+    .contact{
+        background-color: rgba(0, 255, 255, 0.644);
+        width: 100px;
+        text-align: center;
+        border-radius: 10px;
+    }
+    .menubar ul .contact a:hover {
+        color: white;
+    }
+
+/* hero section */
+.herosection h1{
+     padding: 50px 50px;
+     font-size: 70px;
+     color: #fff;
+     text-align: center;
+}
+
+/* second section  */
+.secondsection{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.secondsection .leftside img{
+    width: 500px;
+    border-radius: 10px;
+}
+.secondsection .rightside{
+    width: 445px;
+    padding: 20px 20px;
+    margin: 10px;
+    /* border-radius: 15px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px; */
+    margin-left: 30px;
+    
+}
+.rightside .icon{
+    background-color:#ecf8f2;
+    font-size: 65px;
+    width: 70px;
+    height: 70px;
+    text-align: center;
+    border-radius: 5px;
+}
+.rightside .iconcontent h2{
+    font-size: 30px;
+    padding: 30px 0px 0px 0px;
+    font-weight: 700;
+}
+.iconcontent p{
+    font-size: 17px;
+    padding: 10px 0px;
+}
+
+/* thirdsection */
+.thirdsection{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.thirdsection .rightside img{
+    width: 500px;
+    border-radius: 10px;
+}
+.thirdsection .leftside{
+    width: 445px;
+    padding: 20px 20px;
+    margin: 10px;
+    /* border-radius: 15px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px; */
+    margin-left: 30px;
+    
+}
+.leftside .icon{
+    background-color:#ecf8f2;
+    font-size: 65px;
+    width: 70px;
+    height: 70px;
+    text-align: center;
+    border-radius: 5px;
+}
+.leftside .iconcontent h2{
+    font-size: 30px;
+    padding: 30px 0px 0px 0px;
+    font-weight: 700;
+}
+.iconcontent p{
+    font-size: 17px;
+    padding: 10px 0px;
+}
+
+/* fourthsection */
+.fourthsection{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fourthsection .leftside img{
+    width: 500px;
+    border-radius: 10px;
+}
+.fourthsection .rightside{
+    width: 445px;
+    padding: 20px 20px;
+    margin: 10px;
+    /* border-radius: 15px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px; */
+    margin-left: 30px;
+    
+}
+.rightside .icon{
+    background-color:#ecf8f2;
+    font-size: 65px;
+    width: 70px;
+    height: 70px;
+    text-align: center;
+    border-radius: 5px;
+}
+.rightside .iconcontent h2{
+    font-size: 30px;
+    padding: 30px 0px 0px 0px;
+    font-weight: 700;
+}
+.iconcontent p{
+    font-size: 17px;
+    padding: 10px 0px;
+}
+
+/* fifthsection */
+.fifthsection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("assets/calculator-bg.jpg");
+    /* height: 40vh; */
+    padding: 70px;
+}
+.fifthsection h2{
+    font-size: 40px;
+    color: #fff;
+}
+.button1{
+    padding: 10px 20px;
+    display: flex;
+    justify-content: left;
+    margin: 10px 20px 10px 100px;
+}
+.button1 .btn1, .button1 .btn2{
+    background-color: rgba(28, 189, 28, 0.774);
+    border: 1px solid rgba(255, 255, 255, 0.575);
+    padding: 15px 5px;
+    border-radius: 10px;
+    width: 140px;
+    color: #fff;
+    font-size: 18px;
+}
+.button1 .btn2{
+    background-color: rgba(240, 74, 8, 0.938);
+    margin-left: 20px;
+}
+/* sixthsection */
+.sixthsection{
+    padding: 30px 0px;
+    margin: 20px;
+    /* display: flex; */
+}
+.sixthsection .sixthsecheading{
+    text-align: center;
+}
+.sixthsection .heading{
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+    border-radius: 5px;
+    padding: 20px;
+    width: 250px;
+    margin-left: 40px;
+}
+.sixthcontent{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+    border-radius: 10px;
+    /* width: 800px; */
+    margin: 30px;
+}
+.sixthcontent .leftside{
+    padding: 10px 0px;
+    margin: 15px;
+}
+.sixthcontent .leftside img{
+    width: 400px;
+    border-top-left-radius: 20px;
+}
+.sixthcontent .rightside{
+    width: 350px;
+}
+.sixthcontent .rightside h3{
+    padding: 20px 0px;
+    width: 210px;
+    font-size: 22px;
+} 
+.sixthcontent .rightside p{
+    padding: 10px 0px;
+}
+/* seventhsection */
+.seventhsection{
+    background-color: #212741;
+    padding: 70px 50px;
+}
+.seventhsection img{
+    padding: 10px 0px;
+    margin-left: 50px;
+}
+
+/* footer */
+footer{
+    background-color: #181d30;
+    padding: 10px;
+    /* height: 20vh; */
+    text-align: center;
+}
+footer h3{
+    color: #fff;
+    /* text-align: center; */
+    font-size: 18px;
+    padding: 30px;
+}
+footer h3 a{
+    color:red;
+    text-decoration: none;
+}
+footer h3 a:hover{
+    color: blue;
+}
+
+
+
+@media (min-width:320px) and (max-width:480px){
+
+    /* html,body{
+        overflow-x: hidden;
+    } */
+    .firstsection{
+        height: inherit;
+    }
+
+    .icon img {
+        width: 185px;
+        padding: 0px 0px;
+        margin: 5px 3px;
+        position: relative;
+        }
+    .menubar ul li{
+        padding: 5px;
+        display: block;
+        }
+    .menubar ul li a{
+        color: #000;
+    }
+    .menubar{
+        position: absolute;
+        top: -99%;
+        left: 0;
+        text-align: center;
+    }
+    .contact{
+        text-align: center;
+        width: inherit;
+    }
+    .menubar.active{
+        top: 15%;
+        right: 20%;
+        background-color: rgba(219, 213, 213, 0.904);
+        color: #000;
+        width: 100%;
+        transition: all 0.4s ease-in-out;
+        border: 1px solid #000;
+        border-radius: 10px;
+    }
+    .menubar .supermenu{
+        position: relative;
+        width: 100%;
+    }
+    .menubar .submenu{
+        position: absolute;
+        top: 40%;
+        left: 20%;
+        background-color: rgba(219, 213, 213, 0.904);
+        border-radius: 10px;
+        width: 60%;
+    }
+    .menu i{
+        display: block;
+        margin-top: 20px;
+    }
+    .herosection h1 {
+        padding: 50px 10px;
+        font-size: 35px;
+    }
+    .secondsection, .thirdsection, .fourthsection{
+        display: block;
+        padding: 0px;
+        margin: 10px;
+        height: inherit;
+    }
+    .secondsection .leftside img, .thirdsection .rightside img, .fourthsection .leftside img{
+          width: 100%;
+    }
+    .secondsection .rightside, .thirdsection .leftside, .fourthsection .rightside{
+        width: 100%;
+        padding: 20px 0px;
+        margin: 5px;
+        margin-left: 5px;
+    }
+    .rightside .icon, .leftside .icon{
+        font-size: 50px;
+        width: 55px;
+        height: 55px;
+    }
+    .rightside .iconcontent h2, .leftside .iconcontent h2{
+        font-size: 25px;
+        padding: 25px 0px 0px 0px;
+        font-weight: 700;
+    }
+    .iconcontent p{
+        font-size: 15px;
+        padding: 0px 0px;
+    }
+    .fifthsection{
+        display: block;
+        padding: 5px;
+    }
+    .fifthsection h2 {
+        font-size: 25px;
+        padding: 25px;
+    }
+    .button1 {
+        padding: 0px 0px;
+        margin-left: 25px;
+    }
+    .button1 .btn1, .button1 .btn2 {
+        padding: 10px 0px;
+        width: 108px;
+        font-size: 15px;
+    }
+    .button1 .btn2 {
+        margin-left: 10px;
+    }
+    .sixthsection {
+        padding: 30px 0px;
+        margin: 0px;
+        display: block;
+    }
+    .sixthsection .heading {
+        padding: 15px;
+        width: 205px;
+        margin-left: 55px;
+    }
+    .sixthcontent{
+        display: block;
+        width: 100%;
+        margin: 0px;
+    }
+    .sixthcontent .leftside img {
+        width: 100%;
+    }
+    .sixthcontent .rightside h3 {
+        padding: 0px 15px;
+        font-size: 20px;
+    }
+    .sixthcontent .rightside {
+        width: 100%;
+        padding: 20px 10px;
+        font-size: 15px;
+    }
+    .sixthcontent .rightside p {
+        display: none;
+    }
+    .sixthcontent .leftside {
+        padding: 25px 0px;
+        margin: 25px;
+    }
+
+    
+
+    .seventhsection {
+        padding: 50px 25px;
+        /* margin-top: 15px; */
+    }
+    footer h3{
+        font-size: 15px;
+        padding: 15px;
+    }
+
+
+}

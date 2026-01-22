@@ -1,0 +1,354 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+html,body{
+    overflow-x: hidden;
+}
+
+
+/* first section */
+.firstsection{
+        background-image: url("assets/slide-01.jpg");
+        background-repeat: no-repeat;
+        background-position: top;
+        background-size: cover;
+        padding: 10px;
+    }
+    header{
+        display: flex;
+        justify-content: space-around;
+        align-items: inherit;
+    }
+    .icon img{
+        width: 280px;
+        padding: 5px 10px;
+        margin: 5px 5px;
+    }
+    ol, ul {
+       padding-left: 0;
+    }
+    .menu i{
+        font-size: 30px;
+        margin-top: 30px;
+        display: none;
+    }
+    .menubar ul{
+        margin-top: 15px;
+    }
+    .menubar ul li{
+        list-style-type: none;
+        padding: 10px;
+        display: inline-block;
+        margin-top: 15px;
+    }
+    .menubar ul li a{
+        color: #fff;
+        text-decoration: none;
+        font-size: 16px;
+    }
+    .menubar ul li a:hover{
+        color: #ff4f1ac4;
+        transition: all 0.5s ease-in-out;
+    }
+    .menubar .supermenu{
+        position: relative;
+    }
+    .menubar .submenu{
+        position: absolute;
+        top: 65%;
+        left: -30%;
+        display: none;
+        /* text-align: center; */
+        border-bottom: 1px solid grey;
+    }
+    .submenu li{
+        width: 150px;
+    }
+    .submenu li a{
+       color: #000 !important;
+    }
+    .submenu li a:hover{
+       color:  #ff4f1ac4 !important;
+       margin-left: 20px;
+    }
+    .menubar .supermenu:hover .submenu{
+        display: block;
+        background-color: #fff;
+        border-radius: 10px;  
+    }
+    .contact{
+        background-color: rgba(0, 255, 255, 0.644);
+        width: 100px;
+        text-align: center;
+        border-radius: 10px;
+    }
+    .menubar ul .contact a:hover {
+        color: white;
+    }
+
+/* hero section */
+.herosection h1{
+     padding: 50px 50px;
+     font-size: 70px;
+     color: #fff;
+     text-align: center;
+}
+
+/* secondsection */
+.secondsection{
+    height: 110vh;
+    text-align: center;
+}
+.iframe{
+    position: relative;
+}
+iframe{
+    width:1200px; 
+    height:500px;
+}
+.email{
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    position: absolute;
+    bottom: -25%;
+    left: 10%;
+    width: 250px;
+    text-align: center;
+    padding: 30px 10px;
+}
+.email:hover, .mobileno:hover, .Address:hover{
+    transform: translateY(10px);
+    transition: all 0.5s ease-in-out;
+}
+.icon{
+    font-size: 50px;
+    padding: 0px 30px;
+}
+.emaildetails h3, .number h3, .addressdetails h3{
+    font-size: 25px;
+    padding: 0px 10px;
+}
+.emaildetails h4 a, .number h4 a, .addressdetails h4 a{
+   font-size: 20px;
+   text-decoration: none;
+}
+
+.mobileno{
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    position: absolute;
+    bottom: -25%;
+    left: 40%;
+    width: 250px;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.Address{
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    position: absolute;
+    bottom: -25%;
+    left: 70%;
+    width: 250px;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.thirdsection{
+    height: 100vh;
+    text-align: center;
+}
+.head h5{
+    color: orangered;
+    font-weight: 600;
+}
+.head h3{
+    font-weight: 700;
+}
+form .one, form .two{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+}
+form .phone, form .subject{
+    margin-left: 30px;
+}
+form input{
+    width: 500px;
+    height: 40px;
+    padding: 10px 10px;
+    background-color: #e4cccc60;
+    border: none;
+}
+form textarea{
+    width: 1030px;
+    padding: 10px 10px;
+    height: 150px;
+    background-color: #e4cccc60;
+    border: none;
+}
+form button{
+    margin: 10px;
+    border: none;
+    padding: 10px;
+    color: #fff;
+    background-color: orangered;
+}
+
+
+/* seventhsection */
+
+.seventhsection{
+    background-color: #212741;
+    padding: 70px 50px;
+}
+.seventhsection img{
+    padding: 10px 5px;
+    margin-left: 50px;
+}
+
+/* footer */
+footer{
+    background-color: #181d30;
+    padding: 10px;
+    /* height: 20vh; */
+    text-align: center;
+}
+footer h3{
+    color: #fff;
+    /* text-align: center; */
+    font-size: 18px;
+    padding: 30px;
+}
+footer h3 a{
+    color:red;
+    text-decoration: none;
+}
+footer h3 a:hover{
+    color: blue;
+}
+
+
+
+@media (min-width:320px) and (max-width:480px){
+
+    /* html,body{
+        overflow-x: hidden;
+    } */
+    .firstsection{
+        height: inherit;
+    }
+
+    .icon img {
+        width: 185px;
+        padding: 0px 0px;
+        margin: 5px 3px;
+        position: relative;
+        }
+    .menubar ul li{
+        padding: 5px;
+        display: block;
+        }
+    .menubar ul li a{
+        color: #000;
+    }
+    .menubar{
+        position: absolute;
+        top: -99%;
+        left: 0;
+        text-align: center;
+    }
+    .contact{
+        text-align: center;
+        width: inherit;
+    }
+    .menubar.active{
+        top: 15%;
+        right: 20%;
+        background-color: rgba(219, 213, 213, 0.904);
+        color: #000;
+        width: 100%;
+        transition: all 0.4s ease-in-out;
+        border: 1px solid #000;
+        border-radius: 10px;
+    }
+    .menubar .supermenu{
+        position: relative;
+        width: 100%;
+    }
+    .menubar .submenu{
+        position: absolute;
+        top: 40%;
+        left: 20%;
+        background-color: rgba(219, 213, 213, 0.904);
+        border-radius: 10px;
+        width: 60%;
+    }
+    .menu i{
+        display: block;
+        margin-top: 20px;
+    }
+    .herosection h1 {
+        padding: 40px 50px;
+        font-size: 40px;
+        color: #fff;
+        text-align: center;
+    }
+    .secondsection{
+        height: inherit;
+    }
+    iframe {
+    width: inherit;
+    }
+    .iframe{
+        position: inherit;
+    }
+    .email, .mobileno, .Address{
+        position: inherit;
+        margin: 50px;
+    }
+    .thirdsection{
+        height: inherit;
+    }
+
+    form .one, form .two {
+        display: block;
+        margin: 20px;
+    }
+    form input {
+        width: 100%;
+        margin: 20px 5px;
+    }
+    form .phone, form .subject {
+        margin-left: 0;
+    }
+    form textarea {
+        width: 280px;
+        height: 80px;
+        margin-left: 10px;
+    }
+    form button {
+      font-size: 15px;
+    }
+
+
+    .seventhsection {
+        padding: 50px 25px;
+        /* margin-top: 15px; */
+    }
+    footer h3{
+        font-size: 15px;
+        padding: 15px;
+    }
+
+
+}
